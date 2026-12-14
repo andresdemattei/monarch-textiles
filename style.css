@@ -617,3 +617,14 @@ footer {
     gap: 8px;
   }
 }
+.controls {
+  background: linear-gradient(transparent, #130e0bbf);
+}
+@media (max-width: 380px) {
+  .filters {
+    gap: 10px;
+  }
+  .grid h3 {
+    font-size: 20px;
+  }
+}

@@ -12,10 +12,10 @@ https://www.instagram.com/monarch.decojunin/
 Galería de publicaciones de Euge Peralta. Confirmar atención, disponibilidad y precios con la marca. El cálculo usa la medida de la mesa más dos caídas por eje.
 
 - https://www.instagram.com/p/DgutilLjoZ0/
-- https://www.instagram.com/p/Dgus5FfRW5g/
-- https://www.instagram.com/p/Dgus5JjRovA/
-- https://www.instagram.com/p/Dgus5Osx-7E/
-- https://www.instagram.com/p/Dgus5T7xRVY/
-- https://www.instagram.com/p/Dgus5ZGRbFI/
+- https://www.instagram.com/p/DgLZx5YDzU9/
+- https://www.instagram.com/p/Df46BreIvr2/
+- https://www.instagram.com/p/Dfpt67Fvlyu/
+- https://www.instagram.com/p/DezS3ocDqb1/
+- https://www.instagram.com/p/Deo2llrO2le/
 
 Los derechos de la marca y las fotografías pertenecen a sus respectivos titulares. Verificar autorizaciones y datos comerciales antes del lanzamiento oficial. Tipografías y Lucide con sus licencias en assets.
